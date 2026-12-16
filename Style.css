@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f7;
+    margin: 20px;
+    padding: 20px;
+}
+
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(0, 102, 139);
+}
+
+p {
+    color: #060606;
+    font-size: 20px;
+
+}
+
+b {
+    color: red;
+}
+
+i {
+    color: rgb(41, 138, 41);
+}
+
+mark {
+    background-color: rgb(86, 86, 81);
+}
+
+strong {
+    color: purple;
+}
+
+a {
+    color: rgb(32, 32, 171);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(55, 0, 255);
+    text-decoration: underline;
+}
+
+img {
+    border: 2px solid black;
+    border-radius: 500px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+    background-color: white;
+}
+
+th {
+    background-color: blue;
+    color: white;
+}
+
+td,
+th {
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+li {
+    margin: 8px;
+}
+
+
+form {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 50px;
+    width: 300px;
+}
+
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    display: inline;
+    width: auto;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+audio,
+video,
+iframe {
+    margin-top: 20px;
+    max-width: 100%;
+}
+
+iframe {
+    border-radius: 10px;
+}
+
+hr {
+    border: 1px solid rgb(249, 8, 8);
+    margin: 20px 0;
+}
