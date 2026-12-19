@@ -1,20 +1,220 @@
 <script>
-    console.log("hello World")
-    console.log(typeof(10))
-    console.log(typeof("hello"))
-    console.log(typeof(true))
-    console.log(typeof(10n))
-    console.log(typeof(undefined))
-    console.log(typeof({}))
-    console.log(typeof(1000n))
+    // console.log("hello World")
+    // console.log(typeof(10))
+    // console.log(typeof("hello"))
+    // console.log(typeof(true))
+    // console.log(typeof(10n))
+    // console.log(typeof(undefined))
+    // console.log(typeof({}))
+    // console.log(typeof(1000n))
 
 
-    let a=10;
-    let b=20;
+    // let a=10;
+    // let b=20;
     // console.log(a+b)
     // console.log(a-b)
     // console.log(a*b)
     // console.log(a/b)
-    console.log(a%b)
-    console.log(a**b)
+    // console.log(a%b)
+    // console.log(a**b)
+
+
+    // let x = 0;
+    // console.log("ass:", x += 10);
+    // console.log(5 > 2 && 10 > 5)
+
+
+    // let age = 19;
+    // if (age >= 18) {
+    //     console.log("you can vote!")
+    // }
+    // else {
+    //     console.log("try again!")
+    // }
+
+
+    // for (i = 0; i <= 10; i++) {
+    //     console.log("Value of i:", i);
+    // }
+
+
+    // let i = 0;
+    // while (i <= 10) {
+    //     console.log("value:", i)
+    //     i++;
+    // }
+    // do {
+    //     console.log("value:", i)
+    //     i++;
+    // }
+    // while (i <= 10)
+
+
+    function student(name){
+        console.log("student name:",name);
+    }
+    student("jay");
+
+
+// Original Array
+let numbers = [10, 20, 30, 40, 50];
+console.log(numbers[0])
+
+console.log("\nOriginal Array:", numbers);
+
+
+// // // 1. PUSH - Add item at the end
+// numbers.push(60);
+// console.log("\n1. PUSH - Add item at the end:");
+// console.log(numbers);
+
+
+// // 2. POP - Remove last item
+// numbers.pop();
+// console.log("\n2. POP - Remove last item:");
+// console.log(numbers);
+
+
+// // 3. UNSHIFT - Add item at the beginning
+// numbers.unshift(40);
+// console.log("\n3. UNSHIFT - Add item at the beginning:");
+// console.log(numbers);
+
+
+// // 4. SHIFT - Remove first item
+// numbers.shift();
+// console.log("\n4. SHIFT - Remove first item:");
+// console.log(numbers);
+
+
+// // 5. CONCAT - Join two arrays
+// let arr1 = [1, 2, 3];
+// let arr2 = [4, 5, 6];
+
+// let result = arr1.concat(arr2);
+// console.log("\n5. CONCAT - Join two arrays:");
+// console.log(result);
+
+
+// // 6. JOIN - Convert array into string
+// console.log("\n6. JOIN - Convert array into string:");
+// console.log(numbers.join(" * "));
+
+
+// // 7. REVERSE - Reverse array elements
+// let reverseArray = [...numbers];
+// reverseArray.reverse();
+
+// console.log("\n7. REVERSE - Reverse array:");
+// console.log(reverseArray);
+
+
+// // 8. SORT - Sort array elements
+// let marks = [50, 20, 80, 10, 40];
+
+// marks.sort((a, b) => a - b);
+
+// console.log("\n8. SORT - Sort numbers in ascending order:");
+// console.log(marks);
+
+
+// // 9. SLICE - Get selected elements
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+// let slicedFruits = fruits.slice(1,4);
+
+// console.log("\n9. SLICE - Get selected elements:");
+// console.log(slicedFruits);
+
+
+// // 10. SPLICE - Add or remove elements
+// let colors = ["Red", "Green", "Blue"];
+
+// colors.splice(1, 1, "Yellow");
+
+// console.log("\n10. SPLICE - Remove and add elements:");
+// console.log(colors);
+
+
+// // 11. INDEXOF - Find element position
+// console.log("\n11. INDEXOF - Find element position:");
+// console.log(fruits.indexOf("Banana"));
+
+
+// // 12. INCLUDES - Check whether element exists
+// console.log("\n12. INCLUDES - Check element:");
+// console.log(fruits.includes("Apple"));
+
+
+// 13. MAP - Create a new modified array
+let values = [1, 2, 3, 4, 5];
+
+// let doubleValues = values.map(num => num * 3);
+
+// console.log("\n13. MAP - Multiply each value by 2:");
+// console.log(doubleValues);
+
+
+// // 14. FILTER - Get elements based on condition
+// let filteredValues = values.filter(num => num > 2);
+
+// console.log("\n14. FILTER - Get numbers greater than 2:");
+// console.log(filteredValues);
+
+
+// 15. REDUCE - Calculate single value
+// let total = values.reduce((sum, num) => sum + num, 0);
+
+// console.log("\n15. REDUCE - Calculate total:");
+// console.log(total);
+
+
+// // 16. FOR EACH - Perform operation on each element
+// console.log("\n16. FOR EACH - Display each element:");
+
+// values.forEach(num => {
+//     console.log("Number:", num);
+// });
+
+
+// // 17. ARRAY.FROM - Convert string into array
+// let name = "RAJU";
+
+// let nameArray = Array.from(name);
+
+// console.log("\n17. ARRAY.FROM - Convert string into array:");
+// console.log(nameArray);
+
+
+// // 18. TOSTRING - Convert array into string
+// console.log("\n18. TOSTRING - Convert array into string:");
+// console.log(fruits.toString());
+
+
+// 19. FLAT - Convert nested array into simple array
+let nestedArray = [1, 2, [3, 4], [5, 6]];
+
+let flatArray = nestedArray.flat();
+
+console.log("\n19. FLAT - Convert nested array into simple array:");
+console.log(flatArray);
+
+
+// 20. SORT - Sort strings alphabetically
+let names = ["Raju", "Amit", "Sima", "Priya"];
+
+names.sort();
+
+console.log("\n20. SORT - Sort names alphabetically:");
+console.log(names);
+
+
+// 21. REVERSE - Reverse sorted names
+names.reverse();
+
+console.log("\n21. REVERSE - Reverse names:");
+console.log(names);
+
+
+    
 </script>
