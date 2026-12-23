@@ -1,121 +1,192 @@
+
+/* =================================
+   GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f3f4f7;
-    margin: 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #dff3ff, #f8fcff, #e0f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
     padding: 20px;
+    color: #1e293b;
 }
 
+/* =================================
+   HOME PAGE
+================================= */
 
-h1 {
-    color: blue;
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #ba6a6a;
+    padding: 45px 35px;
     text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(2, 132, 199, 0.12);
+    border: 1px solid #e0f2fe;
 }
 
-h2 {
-    color: rgb(0, 102, 139);
+.container h1 {
+    font-size: 32px;
+    color: #0284c7;
+    margin-bottom: 15px;
 }
 
-p {
-    color: #060606;
-    font-size: 20px;
-
+.container p {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 30px;
 }
 
-b {
-    color: red;
-}
+/* =================================
+   BUTTONS
+================================= */
 
-i {
-    color: rgb(41, 138, 41);
-}
-
-mark {
-    background-color: rgb(86, 86, 81);
-}
-
-strong {
-    color: purple;
-}
-
-a {
-    color: rgb(32, 32, 171);
-    text-decoration: none;
-}
-
-a:hover {
-    color: rgb(55, 0, 255);
-    text-decoration: underline;
-}
-
-img {
-    border: 2px solid black;
-    border-radius: 500px;
-}
-
-table {
-    border-collapse: collapse;
-    width: 50%;
-    background-color: white;
-}
-
-th {
-    background-color: blue;
+button {
+    width: 100%;
+    padding: 13px 20px;
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
     color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 12px;
 }
 
-td,
-th {
-    padding: 10px;
-    border: 1px solid black;
+button:hover {
+    background: linear-gradient(135deg, #0284c7, #0369a1);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(2, 132, 199, 0.25);
+}
+
+/* =================================
+   REGISTER & LOGIN FORM
+================================= */
+
+.form-container {
+    width: 100%;
+    max-width: 430px;
+    background: #ab4343;
+    padding: 40px 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(2, 132, 199, 0.12);
+    border: 1px solid #e0f2fe;
+}
+
+.form-container h1 {
+    color: #0284c7;
+    font-size: 28px;
     text-align: center;
+    margin-bottom: 10px;
 }
 
-li {
-    margin: 8px;
+.form-container p {
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
 }
 
+/* =================================
+   INPUT FIELDS
+================================= */
 
-form {
-    background-color: white;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 50px;
-    width: 300px;
+label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
 }
 
 input {
-    display: block;
-    width: 90%;
-    padding: 10px;
-    margin: 10px 0;
-    box-sizing: border-box;
-}
-
-input[type="radio"] {
-    display: inline;
-    width: auto;
-}
-
-input[type="submit"] {
-    background-color: blue;
-    color: white;
-    border: none;
-    cursor: pointer;
     width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 14px;
+    color: #1e293b;
+    background: #f8fafc;
+    outline: none;
+    transition: all 0.3s ease;
 }
 
-audio,
-video,
-iframe {
+input::placeholder {
+    color: #94a3b8;
+}
+
+input:focus {
+    border-color: #0ea5e9;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.12);
+}
+
+/* =================================
+   FORM BUTTON
+================================= */
+
+.form-container button {
+    margin-top: 5px;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #0369a1;
+    text-decoration: underline;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
     margin-top: 20px;
-    max-width: 100%;
+    font-size: 14px;
 }
 
-iframe {
-    border-radius: 10px;
-}
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
 
-hr {
-    border: 1px solid rgb(249, 8, 8);
-    margin: 20px 0;
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container,
+    .form-container {
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .container h1 {
+        font-size: 26px;
+    }
+
+    .form-container h1 {
+        font-size: 24px;
+    }
 }
