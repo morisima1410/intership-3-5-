@@ -217,36 +217,73 @@
 
 
 
-    let obj = { a: 1, b: 2 }
-    console.log(Object.keys(obj))
-    console.log(Object.values(obj))
-    console.log(Object.entries(obj))
-    console.log(Object.freeze(obj))
-    obj.a = 100;
-    console.log(obj.a)
-    console.log(Object.isFrozen(obj))
-    let arr = [["a", 1], ["b", 2]]
-    console.log(Object.fromEntries(arr))
+    // let obj = { a: 1, b: 2 }
+    // console.log(Object.keys(obj))
+    // console.log(Object.values(obj))
+    // console.log(Object.entries(obj))
+    // console.log(Object.freeze(obj))
+    // obj.a = 100;
+    // console.log(obj.a)
+    // console.log(Object.isFrozen(obj))
+    // let arr = [["a", 1], ["b", 2]]
+    // console.log(Object.fromEntries(arr))
 
-    console.log(this);
-    function test() {
-        console.log(this);
-    }
-    test();
+    // console.log(this);
+    // function test() {
+    //     console.log(this);
+    // }
+    // test();
 
-    const person = {
-        name: "sima",
-        age: 19,
-        city: "surendnagar",
-        moblie_number: 1212121212,
-        greet: function () {
-            console.log("hello:" + this.name);
-            console.log("age:" + this.age);
-            console.log("city:" + this.city)
-            console.log("moblie_number:" + this.moblie_number)
+    // const person = {
+    //     name: "sima",
+    //     age: 19,
+    //     city: "surendnagar",
+    //     moblie_number: 1212121212,
+    //     greet: function () {
+    //         console.log("hello:" + this.name);
+    //         console.log("age:" + this.age);
+    //         console.log("city:" + this.city)
+    //         console.log("moblie_number:" + this.moblie_number)
 
-        }
-    };
-    person.greet();
+    //     }
+    // };
+    // person.greet();
+
+
+
+    let name = "Sima  Mori"
+    console.log(name)
+    console.log("length:",name.length)
+    console.log("CharAt:",name.charAt(1))
+
+
+    let text="JavaScript is grate lan.and JavaScript is not good";
+    console.log(text.indexOf("JavaScript"))
+    console.log(text.lastIndexOf("JavaScript"))
+    console.log(text.length)
+    console.log(text.slice(10,30))
+    console.log(text.substring(4,29))
+
+    let text1="JavaScript"
+    console.log(text1.toLowerCase())
+    console.log(text1.toUpperCase())
+    console.log(text1.trim())
+    console.log(text1.trimStart())
+    console.log(text1.trimEnd())
+    console.log(text1   .includes(" "))
+
+    let text2="  i like js.js is grate."
+    console.log(text2.replace("js","JavaScript"))
+    console.log(text2.replaceAll("js","JavaScript"))
+
+
+
+    console.log(text1.concat(text2))
+
+
+
+
+    
+
 
 </script>
