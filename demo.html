@@ -1,0 +1,57 @@
+<script>
+    let name = "sima";//Global
+    function SayHello() {
+        console.log("student name:", name);
+    }
+    SayHello()
+
+    function greet() {
+        let mess = "hello";//Local
+        console.log(mess)
+    }
+    greet()
+    // console.log(mess)
+
+
+    {
+        let x = 10;
+        console.log(x)
+        var y = 20;
+        console.log(y)
+
+        const z = 30;
+        console.log(z)
+    }
+    // console.log(x)
+    // console.log(y)
+    // console.log(z)
+
+    // function outer(){
+    //     let outervar="outer";
+    //     function inner(){
+    //         console.log(outervar)
+    //     }
+    //     inner()
+    // }
+    // outer()
+
+     function outer(){
+        let cont=0;
+      return function inner(){
+        cont++;
+        console.log("count:",cont)
+      };
+    }
+
+    let counter1=outer();
+    counter1();
+    counter1();
+    counter1();
+    counter1();
+    let counter2=outer();
+    counter2();
+    counter2();
+    counter2();
+
+
+</script>
